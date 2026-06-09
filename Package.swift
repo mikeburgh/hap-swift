@@ -25,7 +25,7 @@ let package = Package(
         .library(name: "HAPSwift", targets: ["HAPSwift"]),
     ],
     dependencies: [
-        .package(url: "https://github.com/mikeburgh/mdns-swift.git", branch: "macos14"),
+        .package(url: "https://github.com/mikeburgh/mdns-swift.git", revision: "bc1992dcce54b061d53295514b01eae6f3ffaa75"),
         .package(url: "https://github.com/apple/swift-crypto.git", from: "4.0.0"),
         .package(url: "https://github.com/apple/swift-log.git", from: "1.0.0"),
         .package(url: "https://github.com/apple/swift-nio.git", from: "2.65.0"),
